@@ -1,7 +1,7 @@
-# Node
+# Node (all subfolders)
 node_modules/
 
-# Env
+# Env (all subfolders)
 .env
 .env.*
 
@@ -11,7 +11,3 @@ node_modules/
 # Build
 dist/
 build/
-
-# OS / Editor
-.DS_Store
-.vscode/
