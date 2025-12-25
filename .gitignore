@@ -1,13 +1,4 @@
-# Node (all subfolders)
-node_modules/
-
-# Env (all subfolders)
-.env
-.env.*
-
-# Logs
-*.log
-
-# Build
-dist/
-build/
+**node_modules
+**.env
+**package-lock.json
+**dist
